@@ -1,5 +1,3 @@
-Features
-
 * [Home](https://github.com/flycartinc/axisubs/wiki)
 
 ## The Basics
