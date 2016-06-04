@@ -3,9 +3,9 @@ Features
 * [Home](https://github.com/flycartinc/axisubs/wiki)
 
 ## The Basics
-* [[Getting started|getting started]]
+* [[Getting started|getting_started]]
 * [[Overview|overview]]
-* [[Requirements|system requirements]]
+* [[Requirements|system_requirements]]
 * [[Installation|installation]]
 
 ## Setup
