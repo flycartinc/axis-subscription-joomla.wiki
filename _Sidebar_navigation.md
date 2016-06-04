@@ -3,20 +3,20 @@ Features
 * [Home](https://github.com/flycartinc/axisubs/wiki)
 
 ## The Basics
-* [[Getting started|getting_started]]
-* [[Overview|overview]]
-* [[Requirements|system_requirements]]
-* [[Installation|installation]]
+* [[Getting started|Getting Started]]
+* [[Overview|Overview]]
+* [[Requirements|System Requirements]]
+* [[Installation|Installation]]
 
 ## Setup
 
 * [[Configuration|configuration]]
 * [[Currencies|Currencies]]
-* [[Taxes|tax]]
+* [[Taxes|Tax]]
 
 ## Plans
 
-* [[Creating and configuring your plan|plans]]
+* [[Creating and configuring your plan|Plans]]
 
 ## Subscriptions
 
@@ -28,7 +28,7 @@ Features
 
 ## Show your plans in website
 
-* [[Display Plans in Frontend|menu]]
+* [[Display Plans in Frontend|Menu]]
 
 ## Integrations
 
