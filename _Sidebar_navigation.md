@@ -1,5 +1,3 @@
-* [Home](https://github.com/flycartinc/axisubs/wiki)
-
 ## The Basics
 * [[Getting started|Getting Started]]
 * [[Overview|Overview]]
